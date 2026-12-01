@@ -1,0 +1,12 @@
+project: savantenvs/open_mower_ros
+target: fuzz_map_replace
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_map_replace/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/build/fuzz_map_replace
+    libfuzzer: true
+    timeout: 5
+    max_length: 131072

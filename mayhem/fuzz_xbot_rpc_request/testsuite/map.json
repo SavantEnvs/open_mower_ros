@@ -1,0 +1,1 @@
+{"jsonrpc": "2.0", "method": "map.replace", "params": {"map": {"areas": [{"outline": [{"x": 0, "y": 0}, {"x": 1, "y": 0}]}]}}, "id": "3"}

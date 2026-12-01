@@ -1,0 +1,12 @@
+project: savantenvs/open_mower_ros
+target: fuzz_xesc2040_serial
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_xesc2040_serial/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/build/fuzz_xesc2040_serial
+    libfuzzer: true
+    timeout: 5
+    max_length: 131072

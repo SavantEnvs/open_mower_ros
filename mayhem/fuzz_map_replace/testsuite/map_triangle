@@ -1,0 +1,1 @@
+[{"areas": [{"id": "a2", "properties": {"type": "mow", "angle": 0.5, "outline_count": 2, "outline_overlap_count": 1, "outline_offset": 0.1, "active": true, "mowable": true}, "outline": [{"x": 0, "y": 0}, {"x": 3, "y": 0}, {"x": 1.5, "y": 2.5}]}], "docking_stations": []}]
