@@ -1,0 +1,12 @@
+project: savantenvs/open_mower_ros
+target: fuzz_xbot_rpc_request
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_xbot_rpc_request/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/build/fuzz_xbot_rpc_request
+    libfuzzer: true
+    timeout: 5
+    max_length: 131072

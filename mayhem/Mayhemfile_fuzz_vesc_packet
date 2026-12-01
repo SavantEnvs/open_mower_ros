@@ -1,0 +1,12 @@
+project: savantenvs/open_mower_ros
+target: fuzz_vesc_packet
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_vesc_packet/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/build/fuzz_vesc_packet
+    libfuzzer: true
+    timeout: 5
+    max_length: 131072
